@@ -1,0 +1,67 @@
+{
+  "businessName": "Vijay Electronics",
+  "ownerName": "Vijay",
+  "siteTitle": "Vijay Electronics — Automatic School Voice Bell System India",
+  "defaultSiteTitle": "Vijay Electronics — Automatic School Voice Bell System India",
+  "phoneNumber": "8090090051",
+  "internationalPhone": "+918090090051",
+  "whatsappNumber": "918090090051",
+  "whatsappURL": "https://wa.me/918090090051",
+  "address": "9 Purani Bazar, Unnao, Uttar Pradesh, India",
+  "businessAddress": "9 Purani Bazar, Unnao, Uttar Pradesh, India",
+  "addressParts": {
+    "streetAddress": "9 Purani Bazar",
+    "addressLocality": "Unnao",
+    "addressRegion": "Uttar Pradesh",
+    "addressCountry": "IN"
+  },
+  "contactEmail": "vijayelectronic689@gmail.com",
+  "hostingProvider": "github-pages",
+  "repositoryURL": "https://github.com/vijayelectronic/automatic-school-bell-system",
+  "repositoryName": "automatic-school-bell-system",
+  "productionURL": "https://vijayelectronic.github.io/automatic-school-bell-system",
+  "customDomain": "",
+  "baseURL": "https://vijayelectronic.github.io/automatic-school-bell-system",
+  "basePath": "/automatic-school-bell-system",
+  "defaultBranch": "main",
+  "googleVerification": "",
+  "searchConsoleVerification": "",
+  "googleVerificationFile": "",
+  "bingVerification": "",
+  "googleAnalyticsID": "",
+  "securityContact": "",
+  "securityExpires": "",
+  "serviceAreas": [
+    "Unnao",
+    "Kanpur",
+    "Lucknow",
+    "Uttar Pradesh",
+    "Pan-India (Enquiry & Confirmation by PIN Code)"
+  ],
+  "localDemoAreas": [
+    "Unnao",
+    "Kanpur",
+    "Lucknow",
+    "Safipur",
+    "Purwa",
+    "Nawabganj",
+    "Hasanganj",
+    "Bangarmau"
+  ],
+  "socialLinks": [],
+  "defaultLanguage": "hi-IN",
+  "crawlerPolicy": {
+    "allowPublicSearchCrawlers": true,
+    "allowOAISearchBot": true,
+    "allowGooglebot": true,
+    "allowBingbot": true,
+    "allowAITrainingCrawlers": true,
+    "aiTrainingBotsNote": "Set allowAITrainingCrawlers to false to disallow GPTBot and CCBot while keeping Googlebot, Bingbot, and OAI-SearchBot allowed."
+  },
+  "build": {
+    "outputDir": "dist",
+    "minArticleWords": 2000,
+    "maxArticleWords": 3000,
+    "preserveOriginalProductImages": true
+  }
+}

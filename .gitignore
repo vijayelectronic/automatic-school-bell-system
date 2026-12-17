@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+*token*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Backups, Archives, Build Output & Local Previews
+_backup_original/
+_backup_edits/
+_releases/
+*.zip
+.DS_Store
+Thumbs.db
+dist/
+
+# Generated Local Test Artifacts (keep markdown reports tracked)
+reports/screenshots/*.png
+reports/lighthouse-*.json
+
+# Editor
+.vscode/
+.idea/

@@ -1,0 +1,34 @@
+{
+  "primary": [
+    {"slug": "index", "file": "index.html", "label": "होम"},
+    {"slug": "india", "file": "india.html", "label": "India Buying Guide"},
+    {"slug": "profiles", "file": "profiles.html", "label": "स्कूल मोड"},
+    {"slug": "zones", "file": "zones.html", "label": "3 ज़ोन"},
+    {"slug": "about", "file": "about.html", "label": "हमारे बारे में"},
+    {"slug": "demo", "file": "demo.html", "label": "कीमत व डेमो"}
+  ],
+  "allMain": [
+    {"slug": "index", "file": "index.html", "label": "01. होम पेज • School Voice Bell"},
+    {"slug": "profiles", "file": "profiles.html", "label": "02. स्कूल मोड (PTM, Exam, Sports, Winter)"},
+    {"slug": "settings", "file": "settings.html", "label": "03. सेटिंग व तकनीकी FAQ"},
+    {"slug": "voice", "file": "voice.html", "label": "04. MP3 वॉयस व 7 स्टाफ कॉल"},
+    {"slug": "demo", "file": "demo.html", "label": "05. कीमत, कोटेशन और फ्री डेमो"},
+    {"slug": "india", "file": "india.html", "label": "06. All India Buying Guide (English)"},
+    {"slug": "zones", "file": "zones.html", "label": "07. 3 Zone School Bell System"},
+    {"slug": "timetable", "file": "timetable.html", "label": "08. 10 स्कूल टाइमटेबल उदाहरण"},
+    {"slug": "installation", "file": "installation.html", "label": "09. PA व एम्पलीफायर इंस्टॉलेशन"},
+    {"slug": "support", "file": "support.html", "label": "10. समस्या निवारण व सपोर्ट"},
+    {"slug": "about", "file": "about.html", "label": "11. विजय इलेक्ट्रॉनिक्स व प्रोफाइल"},
+    {"slug": "examples", "file": "examples.html", "label": "12. 60 व्यावहारिक स्कूल उदाहरण"}
+  ],
+  "supporting": [
+    {"slug": "contact", "file": "contact.html", "label": "संपर्क करें • Contact Us"},
+    {"slug": "product-service", "file": "product-service.html", "label": "प्रोडक्ट व सर्विस जानकारी"},
+    {"slug": "installation-enquiry", "file": "installation-enquiry.html", "label": "इंस्टॉलेशन पूछताछ"},
+    {"slug": "image-gallery", "file": "image-gallery.html", "label": "फोटो गैलरी (असली मशीन)"},
+    {"slug": "video-gallery", "file": "video-gallery.html", "label": "वीडियो गैलरी"},
+    {"slug": "privacy-policy", "file": "privacy-policy.html", "label": "गोपनीयता नीति • Privacy Policy"},
+    {"slug": "terms", "file": "terms.html", "label": "नियम व शर्तें • Terms"},
+    {"slug": "sitemap", "file": "sitemap.html", "label": "HTML साइटमैप"}
+  ]
+}

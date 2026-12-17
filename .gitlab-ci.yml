@@ -1,0 +1,78 @@
+image: python:3.11-slim
+
+stages:
+  - build
+  - test
+  - deploy
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+
+cache:
+  paths:
+    - .cache/pip
+
+before_script:
+  - python --version
+  - pip install --no-cache-dir -r requirements.txt
+
+build_site:
+  stage: build
+  script:
+    - export SITE_BASE_URL="${CI_PAGES_URL:-}"
+    - python scripts/generate_seo.py
+    - python scripts/build.py
+  artifacts:
+    paths:
+      - dist/
+      - seo/KEYWORD_PAGE_MAPPING.md
+      - seo/keyword_mapping.csv
+    expire_in: 1 week
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_PIPELINE_SOURCE == "web"
+
+verify_site:
+  stage: test
+  needs:
+    - build_site
+  script:
+    - export SITE_BASE_URL="${CI_PAGES_URL:-}"
+    - python scripts/verify.py
+  artifacts:
+    when: always
+    paths:
+      - reports/BUILD_VERIFICATION_REPORT.md
+      - reports/verification_report.json
+    expire_in: 1 week
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_PIPELINE_SOURCE == "web"
+
+pages:
+  stage: deploy
+  needs:
+    - build_site
+    - verify_site
+  script:
+    - |
+      PROVIDER=$(python -c "import json; print(json.load(open('site.config.json')).get('hostingProvider',''))")
+      if [ "$PROVIDER" = "github-pages" ]; then
+        echo "hostingProvider is set to github-pages; skipping GitLab Pages publish."
+        exit 0
+      fi
+      export SITE_BASE_URL="${CI_PAGES_URL:-}"
+      python scripts/build.py
+      python scripts/verify.py --skip-hosting-sim
+      echo "Published directory ready for GitLab Pages: ${CI_PAGES_URL}"
+  pages:
+    publish: dist
+  artifacts:
+    paths:
+      - dist
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_PIPELINE_SOURCE == "web"
+      when: manual

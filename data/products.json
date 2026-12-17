@@ -1,0 +1,81 @@
+{
+  "productName": "Automatic School Voice Bell System",
+  "hindiName": "ऑटोमैटिक स्कूल वॉइस बेल सिस्टम",
+  "brand": "VIJAY ELECTRONICS",
+  "frontPanelLabel": "AUTOMATIC SCHOOL CLASS BELL",
+  "category": "Educational Campus Automation & Voice Bell Controller",
+  "verifiedHardwareSummary": {
+    "enclosure": "Black powder-coated metal cabinet with white front/rear fascia and red border lettering",
+    "frontPanel": [
+      "Printed label: AUTOMATIC SCHOOL CLASS BELL",
+      "BELL ON push switch with status indicator",
+      "3.5mm AUDIO JACK (audio output to school amplifier/PA system)",
+      "Blue 15-pin VGA monitor connector"
+    ],
+    "rearPanel": [
+      "AC output socket for automatic amplifier power control (via relay)",
+      "USB port for wired or wireless mouse",
+      "220 V AC mains power lead with 2-pin Indian plug",
+      "External white Wi-Fi antenna",
+      "Unit identification & Mfg./Warranty label plate (verify exact serial & warranty terms on invoice)"
+    ],
+    "displayAndControl": [
+      "Direct VGA monitor + USB mouse standalone interface (no daily PC needed)",
+      "Built-in Wi-Fi Access Point (demo unit local IP: 192.168.4.1) for mobile/laptop control",
+      "Optional connection to existing school Wi-Fi router (hotspot stays available)",
+      "Operates completely offline from saved schedules without internet"
+    ]
+  },
+  "specifications": [
+    {
+      "spec": "Zones Supported",
+      "hindiSpec": "कुल ज़ोन",
+      "value": "3 Independent Zones (Junior / Senior / Primary)",
+      "note": "Requires matching physical speaker lines for independent audio"
+    },
+    {
+      "spec": "Regular Schedule Capacity",
+      "hindiSpec": "नियमित पीरियड स्लॉट",
+      "value": "P0 to P20 (21 slots per zone × 3 = 63 slots per season)",
+      "note": "Separate Summer and Winter schedules (63 + 63 slots) on demo unit"
+    },
+    {
+      "spec": "Special Event Profiles",
+      "hindiSpec": "विशेष मोड प्रोफाइल",
+      "value": "Regular, Exam (8/zone), Sports (8/zone), PTM (6 date/time entries), Half-Day",
+      "note": "Verify exact slot count on supplied production unit before purchase"
+    },
+    {
+      "spec": "Holiday Calendar",
+      "hindiSpec": "अवकाश कैलेंडर",
+      "value": "Automatic Sunday Holiday + up to 30 custom holiday dates",
+      "note": "Supports weekly Mon–Sat checkboxes per period row"
+    },
+    {
+      "spec": "MP3 Voice Storage & Playback",
+      "hindiSpec": "MP3 आवाज़ और ट्रैक",
+      "value": "SD/Storage card ready, track selection 1–999, Volume 1–30",
+      "note": "Supports custom Hindi/English/regional MP3 voice announcements"
+    },
+    {
+      "spec": "Staff Calling & Priority",
+      "hindiSpec": "स्टाफ कॉल और SOS",
+      "value": "7 Staff Calls (Teacher, Staff, Office, Attendant, Security, Reception, Bus Staff) + Emergency SOS",
+      "note": "8-bell sequential queue; SOS overrides muted zones (not a certified life-safety system)"
+    },
+    {
+      "spec": "Power & Recovery",
+      "hindiSpec": "पावर और रिकवरी",
+      "value": "220V AC input, RTC battery timekeeping, Auto-Amplifier AC socket (5s pre-on)",
+      "note": "Checks missed bells in past 5 minutes after power restoration (verify on model)"
+    },
+    {
+      "spec": "Security & Control",
+      "hindiSpec": "सुरक्षा और नियंत्रण",
+      "value": "4–6 digit PIN lock, USB Mouse + VGA Monitor + Mobile Wi-Fi Web UI",
+      "note": "Verify delivered firmware/model labels on written quotation"
+    }
+  ],
+  "disclaimerHindi": "ऊपर दिए गए सभी विवरण डेमो मॉडल और मूल तस्वीरों के आधार पर हैं। वास्तविक आपूर्ति होने वाले मॉडल के पोर्ट, स्लॉट संख्या और शर्तें लिखित कोटेशन और डेमो में सत्यापित की जाती हैं। कोई भी काल्पनिक कीमत या बिना जाँचे दावे यहाँ नहीं दिए गए हैं।",
+  "disclaimerEnglish": "Specifications reflect the documented demonstration controller and original photographs. Exact port behavior, slot limits, and commercial terms are confirmed against the quoted unit during demonstration and in writing."
+}

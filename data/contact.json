@@ -1,0 +1,22 @@
+{
+  "businessName": "VIJAY ELECTRONICS",
+  "ownerName": "Vijay",
+  "primaryProduct": "Automatic School Voice Bell System",
+  "address": "9 Purani Bazar, Unnao, Uttar Pradesh, India",
+  "addressParts": {
+    "streetAddress": "9 Purani Bazar",
+    "addressLocality": "Unnao",
+    "addressRegion": "Uttar Pradesh",
+    "addressCountry": "IN"
+  },
+  "phoneDisplay": "8090090051",
+  "phoneInternational": "+918090090051",
+  "telHref": "tel:+918090090051",
+  "whatsappNumber": "918090090051",
+  "whatsappHref": "https://wa.me/918090090051",
+  "email": "vijayelectronic689@gmail.com",
+  "localDemoAreaHindi": "उन्नाव, कानपुर, लखनऊ और आसपास के स्कूलों के लिए उपलब्धता अनुसार फ्री डेमो।",
+  "localDemoAreaEnglish": "On-site demonstration available by prior confirmation in Unnao, Kanpur, Lucknow, and nearby districts.",
+  "panIndiaNoteHindi": "भारत के किसी भी शहर या पिनकोड से पूछताछ, लिखित कोटेशन और तकनीकी सलाह के लिए संपर्क करें।",
+  "panIndiaNoteEnglish": "Enquiries from all Indian PIN codes are welcome. Delivery, installation, and local service arrangements are confirmed individually."
+}

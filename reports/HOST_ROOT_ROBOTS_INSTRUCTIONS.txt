@@ -1,0 +1,10 @@
+# Host Root robots.txt Reference Instructions
+
+Search crawlers (Googlebot, Bingbot, OAI-SearchBot) ONLY read `/robots.txt` at the **root** of a hostname (`https://hostname/robots.txt`).
+
+1. If you deploy to a **custom domain** (e.g. `https://www.yourdomain.in/`) or a **user root domain** (`https://USERNAME.github.io/`):
+   - The generated `dist/robots.txt` sits directly at the hostname root and works automatically.
+
+2. If you deploy to a **repository subdirectory** (e.g. `https://USERNAME.github.io/REPO/` or `https://NAMESPACE.gitlab.io/PROJECT/`):
+   - `dist/robots.txt` inside `/REPO/robots.txt` does NOT control the parent host `https://USERNAME.github.io/robots.txt`.
+   - To manage root-level crawling for your GitHub/GitLab account root, place your root `robots.txt` in your user root repository (`USERNAME.github.io`), AND in Google Search Console add the **URL-prefix property** for your exact project path (`https://USERNAME.github.io/REPO/`) and submit `https://USERNAME.github.io/REPO/sitemap.xml`.

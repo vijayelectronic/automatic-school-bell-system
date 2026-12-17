@@ -1,0 +1,21 @@
+{
+  "videos": [
+    {
+      "id": "school-film",
+      "titleHi": "बारह बजे किसकी छुट्टी होगी? (5 मिनट की हिंदी डेमो फिल्म)",
+      "titleEn": "Who Leaves at 12 Noon? — Three-Zone School Voice Bell Demo Story",
+      "descriptionHi": "एक ही स्कूल में जूनियर विंग की 12 बजे छुट्टी और सीनियर विंग की परीक्षा के बीच तीन ज़ोन स्कूल वॉइस बेल, मोबाइल सेटिंग और ऑटो एम्पलीफायर कंट्रोल कैसे काम करते हैं — पूरी हिंदी कहानी देखें।",
+      "descriptionEn": "Watch how Vijay Electronics' Automatic School Voice Bell manages a 12:00 noon Junior Wing dismissal while Senior Wing students continue writing exams quietly.",
+      "src": "assets/videos/school.mp4",
+      "poster": "assets/videos/school-poster.webp",
+      "youtubeUrl": "",
+      "durationISO": "PT5M0S",
+      "durationDisplay": "05:00",
+      "width": 1280,
+      "height": 720,
+      "language": "hi-IN",
+      "uploadDate": "2026-12-17",
+      "featured": true
+    }
+  ]
+}

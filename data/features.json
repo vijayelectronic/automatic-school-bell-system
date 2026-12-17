@@ -1,0 +1,76 @@
+{
+  "categories": [
+    {
+      "id": "zones-modes",
+      "titleHi": "तीन ज़ोन और स्मार्ट स्कूल मोड",
+      "titleEn": "Three-Zone Control & School Modes",
+      "features": [
+        {"name": "Automatic School Voice Bell", "hi": "ऑटोमैटिक स्कूल वॉइस बेल", "desc": "Scheduled MP3 tones and spoken announcements without manual ringing."},
+        {"name": "Three Zone School Bell", "hi": "थ्री ज़ोन स्कूल बेल", "desc": "Separate timetables for three campus speaker groups."},
+        {"name": "Junior Wing", "hi": "जूनियर विंग (Zone 1)", "desc": "Dedicated schedule control for Junior section timings."},
+        {"name": "Senior Wing", "hi": "सीनियर विंग (Zone 2)", "desc": "Independent schedule for Senior classes and exam halls."},
+        {"name": "Primary Wing", "hi": "प्राइमरी विंग (Zone 3)", "desc": "Dedicated schedule for early dismissal or primary blocks."},
+        {"name": "Zone Enable and Disable", "hi": "ज़ोन चालू/म्यूट नियंत्रण", "desc": "Mute or enable Z1, Z2, Z3 independently without deleting entries."},
+        {"name": "Regular Mode", "hi": "रेगुलर मोड", "desc": "Standard daily teaching timetable operation."},
+        {"name": "Summer Mode", "hi": "समर मोड", "desc": "Dedicated 63-slot seasonal timetable for summer hours."},
+        {"name": "Winter Mode", "hi": "विंटर मोड", "desc": "Separate 63-slot seasonal timetable for winter opening hours."},
+        {"name": "Examination Mode", "hi": "एग्ज़ाम मोड", "desc": "8 slots per zone (24 total) suppressing normal period bells during papers."},
+        {"name": "Sports Day Mode", "hi": "स्पोर्ट्स डे मोड", "desc": "8 event slots per zone (24 total) for track & field team calls."},
+        {"name": "PTM Meeting Mode", "hi": "PTM मीटिंग मोड", "desc": "Up to 6 dated parent meeting group slots with next-event countdown."},
+        {"name": "Half Day Mode", "hi": "हाफ डे मोड", "desc": "Date-specific early dismissal with automatic suppression of later afternoon bells."}
+      ]
+    },
+    {
+      "id": "calendar-timetable",
+      "titleHi": "कैलेंडर, टाइमटेबल और दैनिक घोषणाएँ",
+      "titleEn": "Calendar, Timetable & Daily Bell Slots",
+      "features": [
+        {"name": "Timetable Management", "hi": "P0 से P20 टाइमटेबल", "desc": "Up to 21 editable period rows per zone with file, time, and day ticks."},
+        {"name": "Saturday Special Schedule", "hi": "शनिवार विशेष सेटिंग", "desc": "Individual Mon–Sat checkboxes per period to skip late weekday bells on Saturday."},
+        {"name": "Sunday Holiday", "hi": "रविवार स्वतः अवकाश", "desc": "Built-in Sunday holiday suppression for regular bells."},
+        {"name": "Custom Holiday Calendar", "hi": "30 विशेष अवकाश कैलेंडर", "desc": "Schedule up to 30 custom school holiday dates in advance."},
+        {"name": "Zero Period Attendance", "hi": "ज़ीरो पीरियड हाज़िरी", "desc": "Dedicated P0 slot for post-assembly roll call announcement."},
+        {"name": "Morning Prayer", "hi": "सुबह प्रार्थना समय", "desc": "Dedicated morning assembly & prayer schedule with protection logic."},
+        {"name": "Pre-Bell Announcement", "hi": "5-मिनट प्री-बेल अलर्ट", "desc": "Advance reminder 5 minutes before a period when spacing allows."},
+        {"name": "Lunch Break Announcement", "hi": "भोजन अवकाश घोषणा", "desc": "Distinct start, 5-minute warning, and return-to-class voice alerts."},
+        {"name": "School Closing Bell", "hi": "स्कूल छुट्टी की घोषणा", "desc": "Clear wing-specific dispersal and bus-line readiness announcements."}
+      ]
+    },
+    {
+      "id": "staff-audio",
+      "titleHi": "MP3 वॉयस सिस्टम और 7 स्टाफ कॉल",
+      "titleEn": "MP3 Audio & 7 Instant Staff Calls",
+      "features": [
+        {"name": "MP3 Voice Playback", "hi": "MP3 वॉयस प्लेबैक (1–999)", "desc": "Select stored tracks from 1 to 999 on the storage card."},
+        {"name": "Custom Audio Announcement", "hi": "कस्टम स्कूल रिकॉर्डिंग", "desc": "Play Hindi, English, or regional recordings in your school's own voice."},
+        {"name": "Manual Audio Playback", "hi": "मैनुअल टेस्ट प्ले व रोक", "desc": "Instant manual playback and stop controls from mobile or monitor."},
+        {"name": "Volume Control", "hi": "वॉल्यूम नियंत्रण (1–30)", "desc": "Adjustable output volume level from 1 to 30."},
+        {"name": "Teacher Calling", "hi": "टीचर कॉल", "desc": "Dedicated quick call announcement for teachers."},
+        {"name": "Staff Calling", "hi": "जनरल स्टाफ कॉल", "desc": "Dedicated quick call announcement for general school staff."},
+        {"name": "Office Staff Calling", "hi": "ऑफिस स्टाफ कॉल", "desc": "Dedicated call for office/clerical staff."},
+        {"name": "Security Calling", "hi": "सिक्योरिटी कॉल", "desc": "Dedicated call for campus security personnel."},
+        {"name": "Reception Calling", "hi": "रिसेप्शन कॉल", "desc": "Dedicated call for reception desk coordination."},
+        {"name": "Bus Staff Calling", "hi": "बस स्टाफ कॉल", "desc": "Dedicated call for school transport and bus coordinators."},
+        {"name": "Attendant Calling", "hi": "अटेंडेंट कॉल", "desc": "Dedicated call for support attendants."},
+        {"name": "Emergency SOS", "hi": "इमरजेंसी SOS अलर्ट", "desc": "Immediate override across all 3 zones even if muted (not a certified life-safety system)."}
+      ]
+    },
+    {
+      "id": "hardware-control",
+      "titleHi": "हार्डवेयर, पावर और ऑफलाइन कंट्रोल",
+      "titleEn": "Hardware, Power Control & Offline Operation",
+      "features": [
+        {"name": "Automatic Amplifier ON/OFF", "hi": "ऑटो एम्पलीफायर पावर कंट्रोल", "desc": "Rear AC socket powers compatible amplifier 5s before announcement and turns off after."},
+        {"name": "Missed Bell Recovery", "hi": "छूटी बेल रिकवरी", "desc": "Checks eligible missed bells from the past 5 minutes after power restoration (demo unit)."},
+        {"name": "RTC Time Management", "hi": "बैटरी बैकअप RTC घड़ी", "desc": "Real-time clock retains date and time across power cuts."},
+        {"name": "Mobile Control", "hi": "मोबाइल वेब कंट्रोल", "desc": "Responsive period-card UI accessible directly from phone browser."},
+        {"name": "Local Wi-Fi Control", "hi": "लोकल Wi-Fi हॉटस्पॉट (192.168.4.1)", "desc": "Built-in Wi-Fi access point plus optional connection to school router."},
+        {"name": "Offline Operation", "hi": "बिना इंटरनेट संचालन", "desc": "Daily ringing, monitor setup, and local hotspot work completely offline."},
+        {"name": "VGA Monitor Support", "hi": "VGA मॉनिटर सपोर्ट", "desc": "Front blue VGA port displays full timetable, clock, and countdown."},
+        {"name": "USB Mouse Support", "hi": "USB माउस सपोर्ट", "desc": "Rear USB port works with wired or wireless mouse with on-screen keypad."},
+        {"name": "PIN Security", "hi": "4–6 अंक PIN सुरक्षा", "desc": "Authorised PIN protects schedule and system configuration edits."},
+        {"name": "Bell Queue Management", "hi": "8-बेल कतार प्रबंधन", "desc": "Queues up to 8 concurrent bells sequentially (SOS -> Timetable -> Manual)."}
+      ]
+    }
+  ]
+}

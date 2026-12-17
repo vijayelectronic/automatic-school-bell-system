@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "q": "क्या स्कूल बेल मशीन चलाने के लिए हर दिन कंप्यूटर या इंटरनेट चालू रखना ज़रूरी है?",
+      "a": "नहीं। टाइमटेबल कंट्रोलर की मेमोरी में सेव रहता है और घड़ी बैटरी बैकअप (RTC) से चलती है। कंप्यूटर या इंटरनेट बंद होने पर भी निर्धारित समय पर घंटियाँ बजती हैं। सेटिंग देखने या बदलने के लिए आप VGA मॉनिटर + USB माउस या फोन के लोकल वाई-फाई (192.168.4.1) का उपयोग कर सकते हैं।"
+    },
+    {
+      "q": "क्या हमारे स्कूल में पहले से लगा पुराना एम्पलीफायर और स्पीकर काम आएगा?",
+      "a": "कई स्कूलों में मौजूदा PA एम्पलीफायर के साथ कंट्रोलर जुड़ सकता है, क्योंकि फ्रंट पैनल पर Audio Jack दिया गया है। लेकिन सही संगतता, ऑटो पावर (AC सॉकेट) लोड और अलग ज़ोन के लिए आपके मौजूदा एम्पलीफायर के मॉडल व स्पीकर लाइनों की जाँच कराना ज़रूरी है।"
+    },
+    {
+      "q": "तीन ज़ोन (Junior, Senior, Primary) में अलग-अलग आवाज़ कैसे जाती है?",
+      "a": "कंट्रोलर में ज़ोन 1 (जूनियर), ज़ोन 2 (सीनियर) और ज़ोन 3 (प्राइमरी) के लिए अलग-अलग टाइमटेबल टैब और ज़ोन ऑन/म्यूट नियंत्रण मिलते हैं। अलग कमरों तक अलग आवाज़ वास्तव में तभी पहुँचेगी जब उन विंग की भौतिक स्पीकर लाइनें भी अलग-अलग जुड़ी हों।"
+    },
+    {
+      "q": "क्या हम अपनी आवाज़ में या हिंदी/अंग्रेज़ी में MP3 घोषणाएँ चला सकते हैं?",
+      "a": "जी हाँ। डेमो मॉडल के स्टोरेज कार्ड में 1 से 999 तक MP3 ट्रैक चुनने की सुविधा है। आप अपने स्कूल की भाषा, प्रार्थना, हाज़िरी, लंच और छुट्टी की रिकॉर्डिंग जोड़ सकते हैं और वॉल्यूम (1–30) सेट कर सकते हैं।"
+    },
+    {
+      "q": "स्कूल बेल सिस्टम की कीमत क्या है और फ्री डेमो कहाँ उपलब्ध है?",
+      "a": "कीमत इस बात पर निर्भर करती है कि आपको केवल कंट्रोलर चाहिए या मॉनिटर, एम्पलीफायर, स्पीकर और केबल सहित पूरा नया सेटअप। इसलिए वेबसाइट पर कोई अनुमानित कीमत नहीं लिखी गई है। उन्नाव, कानपुर, लखनऊ और आसपास के स्कूलों के लिए पुष्टि अनुसार फ्री डेमो उपलब्ध है; भारत के अन्य शहरों से अपने पिनकोड के साथ लिखित कोटेशन मँगवाएँ।"
+    },
+    {
+      "q": "What is the difference between a basic school bell timer and an MP3 voice bell controller?",
+      "a": "A basic timer only triggers an electric gong or single tone. Vijay Electronics' Automatic School Voice Bell plays specific MP3 voice instructions (assembly, attendance, lunch return, exam reminders, 7 staff calls) across 3 configurable zones, with Summer/Winter/Exam/PTM/Sports/Half-Day modes and local Wi-Fi or VGA monitor setup."
+    },
+    {
+      "q": "Can we verify the unit and order from outside Uttar Pradesh?",
+      "a": "Yes. Schools, colleges, and coaching institutes across India can send an enquiry with their city, postal PIN code, wing count, and existing PA details. Supply, transport, installation coordination, and support terms are confirmed individually on a written quotation."
+    }
+  ]
+}

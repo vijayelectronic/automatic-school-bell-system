@@ -1,0 +1,546 @@
+{
+  "timestamp": "2026-12-17T10:36:55.441228",
+  "passed": true,
+  "runs": [
+    {
+      "label": "active_dist",
+      "is_production": true,
+      "base_url": "https://vijayelectronic.github.io/automatic-school-bell-system",
+      "pages": 21,
+      "errors": [],
+      "stats": [
+        {
+          "file": "index.html",
+          "kind": "main",
+          "article_words": 2521,
+          "title": "Automatic School Bell System | MP3 वॉयस बेल • Vijay Electronics"
+        },
+        {
+          "file": "profiles.html",
+          "kind": "main",
+          "article_words": 2541,
+          "title": "स्कूल बेल के PTM, Exam, Sports, Summer व Winter मोड • Vijay Electronics"
+        },
+        {
+          "file": "settings.html",
+          "kind": "main",
+          "article_words": 2238,
+          "title": "स्कूल बेल सेटिंग कैसे करें | मोबाइल Wi-Fi, VGA मॉनिटर, USB माउस व PIN"
+        },
+        {
+          "file": "voice.html",
+          "kind": "main",
+          "article_words": 2098,
+          "title": "MP3 School Voice Bell | हिंदी घोषणाएँ, ज़ीरो पीरियड और 7 स्टाफ कॉल"
+        },
+        {
+          "file": "demo.html",
+          "kind": "main",
+          "article_words": 2115,
+          "title": "स्कूल बेल की कीमत, कोटेशन और फ्री डेमो | उन्नाव, कानपुर, लखनऊ व भारत"
+        },
+        {
+          "file": "india.html",
+          "kind": "main",
+          "article_words": 2256,
+          "title": "Automatic School Bell System India | Price, Specs & Buying Guide"
+        },
+        {
+          "file": "zones.html",
+          "kind": "main",
+          "article_words": 2112,
+          "title": "3 Zone School Bell System | Junior, Senior & Primary Wing Timings"
+        },
+        {
+          "file": "timetable.html",
+          "kind": "main",
+          "article_words": 2121,
+          "title": "School Bell Timetable Examples | 10 Sample Schedules & Voice Scripts"
+        },
+        {
+          "file": "installation.html",
+          "kind": "main",
+          "article_words": 2199,
+          "title": "School Bell Installation Guide | Existing PA System, Amplifier & VGA"
+        },
+        {
+          "file": "support.html",
+          "kind": "main",
+          "article_words": 2157,
+          "title": "Automatic School Bell Troubleshooting | Timer, Wi-Fi, PIN & Audio Fix"
+        },
+        {
+          "file": "about.html",
+          "kind": "main",
+          "article_words": 2076,
+          "title": "विजय इलेक्ट्रॉनिक्स उन्नाव | Vijay • School Voice Bell Demo & Contact"
+        },
+        {
+          "file": "examples.html",
+          "kind": "main",
+          "article_words": 2145,
+          "title": "बोलने वाली स्कूल घंटी के 60 व्यावहारिक उदाहरण | डेमो जाँच गाइड"
+        },
+        {
+          "file": "contact.html",
+          "kind": "utility",
+          "article_words": 208,
+          "title": "संपर्क करें | विजय इलेक्ट्रॉनिक्स उन्नाव — स्कूल बेल डेमो व कोटेशन (8090090051)"
+        },
+        {
+          "file": "product-service.html",
+          "kind": "utility",
+          "article_words": 236,
+          "title": "Automatic School Voice Bell Product & Service Information | Vijay Electronics"
+        },
+        {
+          "file": "installation-enquiry.html",
+          "kind": "utility",
+          "article_words": 153,
+          "title": "स्कूल बेल इंस्टॉलेशन और PA संगतता पूछताछ | Vijay Electronics"
+        },
+        {
+          "file": "image-gallery.html",
+          "kind": "utility",
+          "article_words": 178,
+          "title": "असली स्कूल बेल मशीन फोटो और स्क्रीनशॉट गैलरी | Vijay Electronics"
+        },
+        {
+          "file": "video-gallery.html",
+          "kind": "utility",
+          "article_words": 156,
+          "title": "स्कूल वॉइस बेल हिंदी डेमो फिल्म और वीडियो गैलरी | Vijay Electronics"
+        },
+        {
+          "file": "privacy-policy.html",
+          "kind": "utility",
+          "article_words": 223,
+          "title": "गोपनीयता नीति (Privacy Policy) | Vijay Electronics Unnao"
+        },
+        {
+          "file": "terms.html",
+          "kind": "utility",
+          "article_words": 257,
+          "title": "नियम, शर्तें और उत्पाद प्रकटीकरण | Vijay Electronics Unnao"
+        },
+        {
+          "file": "sitemap.html",
+          "kind": "utility",
+          "article_words": 37,
+          "title": "HTML साइटमैप — सभी 12 मुख्य गाइड व उपयोगी पेज | Vijay Electronics"
+        },
+        {
+          "file": "404.html",
+          "kind": "error",
+          "article_words": 37,
+          "title": "404 — पेज नहीं मिला | Vijay Electronics School Voice Bell"
+        }
+      ]
+    },
+    {
+      "label": "sim_root_custom_domain",
+      "is_production": true,
+      "base_url": "https://vijay-root-verify.in",
+      "pages": 21,
+      "errors": [],
+      "stats": [
+        {
+          "file": "index.html",
+          "kind": "main",
+          "article_words": 2521,
+          "title": "Automatic School Bell System | MP3 वॉयस बेल • Vijay Electronics"
+        },
+        {
+          "file": "profiles.html",
+          "kind": "main",
+          "article_words": 2541,
+          "title": "स्कूल बेल के PTM, Exam, Sports, Summer व Winter मोड • Vijay Electronics"
+        },
+        {
+          "file": "settings.html",
+          "kind": "main",
+          "article_words": 2238,
+          "title": "स्कूल बेल सेटिंग कैसे करें | मोबाइल Wi-Fi, VGA मॉनिटर, USB माउस व PIN"
+        },
+        {
+          "file": "voice.html",
+          "kind": "main",
+          "article_words": 2098,
+          "title": "MP3 School Voice Bell | हिंदी घोषणाएँ, ज़ीरो पीरियड और 7 स्टाफ कॉल"
+        },
+        {
+          "file": "demo.html",
+          "kind": "main",
+          "article_words": 2115,
+          "title": "स्कूल बेल की कीमत, कोटेशन और फ्री डेमो | उन्नाव, कानपुर, लखनऊ व भारत"
+        },
+        {
+          "file": "india.html",
+          "kind": "main",
+          "article_words": 2256,
+          "title": "Automatic School Bell System India | Price, Specs & Buying Guide"
+        },
+        {
+          "file": "zones.html",
+          "kind": "main",
+          "article_words": 2112,
+          "title": "3 Zone School Bell System | Junior, Senior & Primary Wing Timings"
+        },
+        {
+          "file": "timetable.html",
+          "kind": "main",
+          "article_words": 2121,
+          "title": "School Bell Timetable Examples | 10 Sample Schedules & Voice Scripts"
+        },
+        {
+          "file": "installation.html",
+          "kind": "main",
+          "article_words": 2199,
+          "title": "School Bell Installation Guide | Existing PA System, Amplifier & VGA"
+        },
+        {
+          "file": "support.html",
+          "kind": "main",
+          "article_words": 2157,
+          "title": "Automatic School Bell Troubleshooting | Timer, Wi-Fi, PIN & Audio Fix"
+        },
+        {
+          "file": "about.html",
+          "kind": "main",
+          "article_words": 2076,
+          "title": "विजय इलेक्ट्रॉनिक्स उन्नाव | Vijay • School Voice Bell Demo & Contact"
+        },
+        {
+          "file": "examples.html",
+          "kind": "main",
+          "article_words": 2145,
+          "title": "बोलने वाली स्कूल घंटी के 60 व्यावहारिक उदाहरण | डेमो जाँच गाइड"
+        },
+        {
+          "file": "contact.html",
+          "kind": "utility",
+          "article_words": 208,
+          "title": "संपर्क करें | विजय इलेक्ट्रॉनिक्स उन्नाव — स्कूल बेल डेमो व कोटेशन (8090090051)"
+        },
+        {
+          "file": "product-service.html",
+          "kind": "utility",
+          "article_words": 236,
+          "title": "Automatic School Voice Bell Product & Service Information | Vijay Electronics"
+        },
+        {
+          "file": "installation-enquiry.html",
+          "kind": "utility",
+          "article_words": 153,
+          "title": "स्कूल बेल इंस्टॉलेशन और PA संगतता पूछताछ | Vijay Electronics"
+        },
+        {
+          "file": "image-gallery.html",
+          "kind": "utility",
+          "article_words": 178,
+          "title": "असली स्कूल बेल मशीन फोटो और स्क्रीनशॉट गैलरी | Vijay Electronics"
+        },
+        {
+          "file": "video-gallery.html",
+          "kind": "utility",
+          "article_words": 156,
+          "title": "स्कूल वॉइस बेल हिंदी डेमो फिल्म और वीडियो गैलरी | Vijay Electronics"
+        },
+        {
+          "file": "privacy-policy.html",
+          "kind": "utility",
+          "article_words": 223,
+          "title": "गोपनीयता नीति (Privacy Policy) | Vijay Electronics Unnao"
+        },
+        {
+          "file": "terms.html",
+          "kind": "utility",
+          "article_words": 257,
+          "title": "नियम, शर्तें और उत्पाद प्रकटीकरण | Vijay Electronics Unnao"
+        },
+        {
+          "file": "sitemap.html",
+          "kind": "utility",
+          "article_words": 37,
+          "title": "HTML साइटमैप — सभी 12 मुख्य गाइड व उपयोगी पेज | Vijay Electronics"
+        },
+        {
+          "file": "404.html",
+          "kind": "error",
+          "article_words": 37,
+          "title": "404 — पेज नहीं मिला | Vijay Electronics School Voice Bell"
+        }
+      ]
+    },
+    {
+      "label": "sim_subdirectory",
+      "is_production": true,
+      "base_url": "https://vijay-sub-verify.github.io/school-bell-demo",
+      "pages": 21,
+      "errors": [],
+      "stats": [
+        {
+          "file": "index.html",
+          "kind": "main",
+          "article_words": 2521,
+          "title": "Automatic School Bell System | MP3 वॉयस बेल • Vijay Electronics"
+        },
+        {
+          "file": "profiles.html",
+          "kind": "main",
+          "article_words": 2541,
+          "title": "स्कूल बेल के PTM, Exam, Sports, Summer व Winter मोड • Vijay Electronics"
+        },
+        {
+          "file": "settings.html",
+          "kind": "main",
+          "article_words": 2238,
+          "title": "स्कूल बेल सेटिंग कैसे करें | मोबाइल Wi-Fi, VGA मॉनिटर, USB माउस व PIN"
+        },
+        {
+          "file": "voice.html",
+          "kind": "main",
+          "article_words": 2098,
+          "title": "MP3 School Voice Bell | हिंदी घोषणाएँ, ज़ीरो पीरियड और 7 स्टाफ कॉल"
+        },
+        {
+          "file": "demo.html",
+          "kind": "main",
+          "article_words": 2115,
+          "title": "स्कूल बेल की कीमत, कोटेशन और फ्री डेमो | उन्नाव, कानपुर, लखनऊ व भारत"
+        },
+        {
+          "file": "india.html",
+          "kind": "main",
+          "article_words": 2256,
+          "title": "Automatic School Bell System India | Price, Specs & Buying Guide"
+        },
+        {
+          "file": "zones.html",
+          "kind": "main",
+          "article_words": 2112,
+          "title": "3 Zone School Bell System | Junior, Senior & Primary Wing Timings"
+        },
+        {
+          "file": "timetable.html",
+          "kind": "main",
+          "article_words": 2121,
+          "title": "School Bell Timetable Examples | 10 Sample Schedules & Voice Scripts"
+        },
+        {
+          "file": "installation.html",
+          "kind": "main",
+          "article_words": 2199,
+          "title": "School Bell Installation Guide | Existing PA System, Amplifier & VGA"
+        },
+        {
+          "file": "support.html",
+          "kind": "main",
+          "article_words": 2157,
+          "title": "Automatic School Bell Troubleshooting | Timer, Wi-Fi, PIN & Audio Fix"
+        },
+        {
+          "file": "about.html",
+          "kind": "main",
+          "article_words": 2076,
+          "title": "विजय इलेक्ट्रॉनिक्स उन्नाव | Vijay • School Voice Bell Demo & Contact"
+        },
+        {
+          "file": "examples.html",
+          "kind": "main",
+          "article_words": 2145,
+          "title": "बोलने वाली स्कूल घंटी के 60 व्यावहारिक उदाहरण | डेमो जाँच गाइड"
+        },
+        {
+          "file": "contact.html",
+          "kind": "utility",
+          "article_words": 208,
+          "title": "संपर्क करें | विजय इलेक्ट्रॉनिक्स उन्नाव — स्कूल बेल डेमो व कोटेशन (8090090051)"
+        },
+        {
+          "file": "product-service.html",
+          "kind": "utility",
+          "article_words": 236,
+          "title": "Automatic School Voice Bell Product & Service Information | Vijay Electronics"
+        },
+        {
+          "file": "installation-enquiry.html",
+          "kind": "utility",
+          "article_words": 153,
+          "title": "स्कूल बेल इंस्टॉलेशन और PA संगतता पूछताछ | Vijay Electronics"
+        },
+        {
+          "file": "image-gallery.html",
+          "kind": "utility",
+          "article_words": 178,
+          "title": "असली स्कूल बेल मशीन फोटो और स्क्रीनशॉट गैलरी | Vijay Electronics"
+        },
+        {
+          "file": "video-gallery.html",
+          "kind": "utility",
+          "article_words": 156,
+          "title": "स्कूल वॉइस बेल हिंदी डेमो फिल्म और वीडियो गैलरी | Vijay Electronics"
+        },
+        {
+          "file": "privacy-policy.html",
+          "kind": "utility",
+          "article_words": 223,
+          "title": "गोपनीयता नीति (Privacy Policy) | Vijay Electronics Unnao"
+        },
+        {
+          "file": "terms.html",
+          "kind": "utility",
+          "article_words": 257,
+          "title": "नियम, शर्तें और उत्पाद प्रकटीकरण | Vijay Electronics Unnao"
+        },
+        {
+          "file": "sitemap.html",
+          "kind": "utility",
+          "article_words": 37,
+          "title": "HTML साइटमैप — सभी 12 मुख्य गाइड व उपयोगी पेज | Vijay Electronics"
+        },
+        {
+          "file": "404.html",
+          "kind": "error",
+          "article_words": 37,
+          "title": "404 — पेज नहीं मिला | Vijay Electronics School Voice Bell"
+        }
+      ]
+    },
+    {
+      "label": "sim_gitlab_unique",
+      "is_production": true,
+      "base_url": "https://school-bell-u123.gitlab.io",
+      "pages": 21,
+      "errors": [],
+      "stats": [
+        {
+          "file": "index.html",
+          "kind": "main",
+          "article_words": 2521,
+          "title": "Automatic School Bell System | MP3 वॉयस बेल • Vijay Electronics"
+        },
+        {
+          "file": "profiles.html",
+          "kind": "main",
+          "article_words": 2541,
+          "title": "स्कूल बेल के PTM, Exam, Sports, Summer व Winter मोड • Vijay Electronics"
+        },
+        {
+          "file": "settings.html",
+          "kind": "main",
+          "article_words": 2238,
+          "title": "स्कूल बेल सेटिंग कैसे करें | मोबाइल Wi-Fi, VGA मॉनिटर, USB माउस व PIN"
+        },
+        {
+          "file": "voice.html",
+          "kind": "main",
+          "article_words": 2098,
+          "title": "MP3 School Voice Bell | हिंदी घोषणाएँ, ज़ीरो पीरियड और 7 स्टाफ कॉल"
+        },
+        {
+          "file": "demo.html",
+          "kind": "main",
+          "article_words": 2115,
+          "title": "स्कूल बेल की कीमत, कोटेशन और फ्री डेमो | उन्नाव, कानपुर, लखनऊ व भारत"
+        },
+        {
+          "file": "india.html",
+          "kind": "main",
+          "article_words": 2256,
+          "title": "Automatic School Bell System India | Price, Specs & Buying Guide"
+        },
+        {
+          "file": "zones.html",
+          "kind": "main",
+          "article_words": 2112,
+          "title": "3 Zone School Bell System | Junior, Senior & Primary Wing Timings"
+        },
+        {
+          "file": "timetable.html",
+          "kind": "main",
+          "article_words": 2121,
+          "title": "School Bell Timetable Examples | 10 Sample Schedules & Voice Scripts"
+        },
+        {
+          "file": "installation.html",
+          "kind": "main",
+          "article_words": 2199,
+          "title": "School Bell Installation Guide | Existing PA System, Amplifier & VGA"
+        },
+        {
+          "file": "support.html",
+          "kind": "main",
+          "article_words": 2157,
+          "title": "Automatic School Bell Troubleshooting | Timer, Wi-Fi, PIN & Audio Fix"
+        },
+        {
+          "file": "about.html",
+          "kind": "main",
+          "article_words": 2076,
+          "title": "विजय इलेक्ट्रॉनिक्स उन्नाव | Vijay • School Voice Bell Demo & Contact"
+        },
+        {
+          "file": "examples.html",
+          "kind": "main",
+          "article_words": 2145,
+          "title": "बोलने वाली स्कूल घंटी के 60 व्यावहारिक उदाहरण | डेमो जाँच गाइड"
+        },
+        {
+          "file": "contact.html",
+          "kind": "utility",
+          "article_words": 208,
+          "title": "संपर्क करें | विजय इलेक्ट्रॉनिक्स उन्नाव — स्कूल बेल डेमो व कोटेशन (8090090051)"
+        },
+        {
+          "file": "product-service.html",
+          "kind": "utility",
+          "article_words": 236,
+          "title": "Automatic School Voice Bell Product & Service Information | Vijay Electronics"
+        },
+        {
+          "file": "installation-enquiry.html",
+          "kind": "utility",
+          "article_words": 153,
+          "title": "स्कूल बेल इंस्टॉलेशन और PA संगतता पूछताछ | Vijay Electronics"
+        },
+        {
+          "file": "image-gallery.html",
+          "kind": "utility",
+          "article_words": 178,
+          "title": "असली स्कूल बेल मशीन फोटो और स्क्रीनशॉट गैलरी | Vijay Electronics"
+        },
+        {
+          "file": "video-gallery.html",
+          "kind": "utility",
+          "article_words": 156,
+          "title": "स्कूल वॉइस बेल हिंदी डेमो फिल्म और वीडियो गैलरी | Vijay Electronics"
+        },
+        {
+          "file": "privacy-policy.html",
+          "kind": "utility",
+          "article_words": 223,
+          "title": "गोपनीयता नीति (Privacy Policy) | Vijay Electronics Unnao"
+        },
+        {
+          "file": "terms.html",
+          "kind": "utility",
+          "article_words": 257,
+          "title": "नियम, शर्तें और उत्पाद प्रकटीकरण | Vijay Electronics Unnao"
+        },
+        {
+          "file": "sitemap.html",
+          "kind": "utility",
+          "article_words": 37,
+          "title": "HTML साइटमैप — सभी 12 मुख्य गाइड व उपयोगी पेज | Vijay Electronics"
+        },
+        {
+          "file": "404.html",
+          "kind": "error",
+          "article_words": 37,
+          "title": "404 — पेज नहीं मिला | Vijay Electronics School Voice Bell"
+        }
+      ]
+    }
+  ]
+}
