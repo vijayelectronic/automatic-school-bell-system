@@ -19,6 +19,7 @@ _backup_original/
 _backup_edits/
 _releases/
 *.zip
+/*.mp4
 .DS_Store
 Thumbs.db
 dist/

@@ -266,18 +266,43 @@ def render_features_and_specs(features_data: dict, products_data: dict, show_pro
 </section>"""
 
 
-def render_video_block(videos_data: dict, target: ResolvedTarget) -> str:
+def page_videos(videos_data: dict, page_key: str) -> list[dict]:
+    items = []
+    for v in videos_data.get("videos", []):
+        allowed = v.get("pages")
+        if page_key == "video-gallery" or not allowed or page_key in allowed:
+            items.append(v)
+    return items
+
+
+def render_video_block(videos_data: dict, target: ResolvedTarget, page_key: str) -> str:
     blocks = []
-    for v in videos_data["videos"]:
+    for idx, v in enumerate(page_videos(videos_data, page_key)):
         v_src = asset_href(v["src"], target)
         p_src = asset_href(v["poster"], target)
+        cls = "movie movie-vertical" if v.get("orientation") == "vertical" or v["height"] > v["width"] else "movie"
+        anchor_id = "film" if idx == 0 else f"film-{v['id']}"
+
+        seo_box = ""
+        if v.get("seoSummaryHi") or v.get("seoBullets") or v.get("transcriptHi"):
+            bullets_html = ""
+            if v.get("seoBullets"):
+                bullets_html = "<ul>" + "".join(f"<li>{html.escape(b)}</li>" for b in v["seoBullets"]) + "</ul>"
+            trans_html = ""
+            if v.get("transcriptHi"):
+                trans_html = f'<div class="video-transcript"><strong>वीडियो संवाद (Transcript):</strong> “{html.escape(v["transcriptHi"])}”</div>'
+            seo_head = html.escape(v.get("seoHeadingHi") or "वीडियो सारांश व मुख्य बिंदु")
+            seo_sum = f"<p>{html.escape(v['seoSummaryHi'])}</p>" if v.get("seoSummaryHi") else ""
+            seo_box = f'<div class="video-seo-box"><h3>{seo_head}</h3>{seo_sum}{bullets_html}{trans_html}</div>'
+
         blocks.append(
-            f'<section class="movie" id="film" aria-labelledby="vid-{v["id"]}">'
+            f'<section class="{cls}" id="{anchor_id}" aria-labelledby="vid-{v["id"]}">'
             f'<video width="{v["width"]}" height="{v["height"]}" controls preload="none" playsinline poster="{p_src}" aria-label="{html.escape(v["titleHi"])}" src="{v_src}"></video>'
-            f'<div><span class="hero-tag">{html.escape(v["durationDisplay"])} • हिंदी डेमो फिल्म</span>'
+            f'<div><span class="hero-tag">{html.escape(v["durationDisplay"])}</span>'
             f'<h2 id="vid-{v["id"]}">{html.escape(v["titleHi"])}</h2>'
             f'<p>{html.escape(v["descriptionHi"])}</p>'
             f'<p style="font-size:14.5px;color:#b8d0e4">{html.escape(v["descriptionEn"])}</p>'
+            f'{seo_box}'
             f'</div></section>'
         )
     return "".join(blocks)
@@ -470,18 +495,21 @@ def build_json_ld(
             "url": page_url,
         })
 
-    if page_key in ("index", "about", "video-gallery") and videos_data.get("videos"):
-        v = videos_data["videos"][0]
-        graph.append({
-            "@type": "VideoObject",
-            "name": v["titleHi"],
-            "description": v["descriptionHi"],
-            "thumbnailUrl": absolute_url(v["poster"], target),
-            "contentUrl": absolute_url(v["src"], target),
-            "uploadDate": v["uploadDate"],
-            "duration": v["durationISO"],
-            "inLanguage": v["language"],
-        })
+    if page_key in ("index", "profiles", "about", "video-gallery") and videos_data.get("videos"):
+        for v in page_videos(videos_data, page_key):
+            v_obj: dict[str, Any] = {
+                "@type": "VideoObject",
+                "name": v["titleHi"],
+                "description": v.get("seoSummaryHi") or v["descriptionHi"],
+                "thumbnailUrl": absolute_url(v["poster"], target),
+                "contentUrl": absolute_url(v["src"], target),
+                "uploadDate": v["uploadDate"],
+                "duration": v["durationISO"],
+                "inLanguage": v["language"],
+            }
+            if v.get("transcriptHi"):
+                v_obj["transcript"] = v["transcriptHi"]
+            graph.append(v_obj)
 
     if page_key == "index" and faq_data.get("items"):
         graph.append({
@@ -596,6 +624,12 @@ def write_robots_llms_sitemaps(
         for feat in cat["features"]:
             full_lines.append(f"- {feat['name']} ({feat['hi']}): {feat['desc']}")
     full_lines.append("")
+    full_lines.append("## Demonstration Videos & Transcripts")
+    for v in videos_data.get("videos", []):
+        full_lines.append(f"- **{v['titleHi']}** ({v['durationDisplay']}): {v.get('seoSummaryHi') or v['descriptionHi']}")
+        if v.get("transcriptHi"):
+            full_lines.append(f"  Transcript: {v['transcriptHi']}")
+    full_lines.append("")
     full_lines.append("## Frequently Asked Questions")
     for item in faq_data["items"]:
         full_lines.append(f"- **Q: {item['q']}**\n  A: {item['a']}")
@@ -655,9 +689,11 @@ def write_robots_llms_sitemaps(
             thumb = html.escape(absolute_url(v["poster"], target))
             content = html.escape(absolute_url(v["src"], target))
             v_title = html.escape(v["titleHi"])
-            v_desc = html.escape(v["descriptionHi"])
+            v_desc = html.escape(v.get("seoSummaryHi") or v["descriptionHi"])
             pub_date = html.escape(v["uploadDate"])
-            for vpage in ("index.html", "video-gallery.html", "about.html"):
+            dur_sec = int(v.get("durationSeconds") or 300)
+            v_pages = [pages[p]["file"] for p in v.get("pages", ["index", "video-gallery"]) if p in pages]
+            for vpage in v_pages:
                 ploc = html.escape(absolute_url(vpage, target))
                 vid_entries.append(
                     f"  <url>\n    <loc>{ploc}</loc>\n    <video:video>\n"
@@ -665,7 +701,7 @@ def write_robots_llms_sitemaps(
                     f"      <video:title>{v_title}</video:title>\n"
                     f"      <video:description>{v_desc}</video:description>\n"
                     f"      <video:content_loc>{content}</video:content_loc>\n"
-                    f"      <video:duration>300</video:duration>\n"
+                    f"      <video:duration>{dur_sec}</video:duration>\n"
                     f"      <video:publication_date>{pub_date}</video:publication_date>\n"
                     f"      <video:family_friendly>yes</video:family_friendly>\n"
                     f"    </video:video>\n  </url>"
@@ -892,7 +928,7 @@ def build_site(cli_base_url: str = "", out_override: str = "") -> ResolvedTarget
         if meta.get("showProductSpecs"):
             rich_sections.append(render_features_and_specs(features_data, products_data, show_process=(page_key == "index")))
         if meta.get("showVideo"):
-            rich_sections.append(render_video_block(videos_data, target))
+            rich_sections.append(render_video_block(videos_data, target, page_key))
         if meta.get("showFaq"):
             rich_sections.append(render_faq_block(faq_data))
         if meta.get("showEnquiry"):

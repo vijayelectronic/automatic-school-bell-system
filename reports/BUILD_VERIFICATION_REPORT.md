@@ -1,6 +1,6 @@
 # Build & SEO Verification Report
 
-- **Timestamp:** 2026-12-17T11:26:51.293759
+- **Timestamp:** 2026-12-18T10:43:43.677834
 - **Overall Status:** PASS (0 errors)
 
 ## Check: `active_dist` (Production — https://vijayelectronic.github.io/automatic-school-bell-system)
@@ -34,7 +34,7 @@
 | `product-service.html` | utility | 236 | Automatic School Voice Bell Product & Service Information | Vijay Electronics |
 | `installation-enquiry.html` | utility | 153 | स्कूल बेल इंस्टॉलेशन और PA संगतता पूछताछ | Vijay Electronics |
 | `image-gallery.html` | utility | 178 | असली स्कूल बेल मशीन फोटो और स्क्रीनशॉट गैलरी | Vijay Electronics |
-| `video-gallery.html` | utility | 156 | स्कूल वॉइस बेल हिंदी डेमो फिल्म और वीडियो गैलरी | Vijay Electronics |
+| `video-gallery.html` | utility | 170 | स्कूल वॉइस बेल हिंदी डेमो फिल्म और वीडियो गैलरी | Vijay Electronics |
 | `privacy-policy.html` | utility | 223 | गोपनीयता नीति (Privacy Policy) | Vijay Electronics Unnao |
 | `terms.html` | utility | 257 | नियम, शर्तें और उत्पाद प्रकटीकरण | Vijay Electronics Unnao |
 | `sitemap.html` | utility | 37 | HTML साइटमैप — सभी 12 मुख्य गाइड व उपयोगी पेज | Vijay Electronics |

@@ -2,14 +2,13 @@
 
 from __future__ import annotations
 
-import functools
-import http.server
 import json
-import socketserver
-import threading
 from datetime import datetime
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+
+from preview_server import start_preview_server
+from url_utils import resolve_deployment_target
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
@@ -23,30 +22,18 @@ CHROME_PATHS = [
 ]
 
 
-class QuietHandler(http.server.SimpleHTTPRequestHandler):
-    def log_message(self, format: str, *args) -> None:
-        pass
-
-
-def start_server(directory: Path):
-    handler = functools.partial(QuietHandler, directory=str(directory))
-    httpd = socketserver.TCPServer(("127.0.0.1", 0), handler)
-    port = httpd.server_address[1]
-    t = threading.Thread(target=httpd.serve_forever, daemon=True)
-    t.start()
-    return httpd, port
-
-
 def main() -> None:
     if not DIST.is_dir():
         raise SystemExit("dist/ directory not found. Run build.py first.")
 
+    config = json.loads((ROOT / "site.config.json").read_text(encoding="utf-8"))
+    target = resolve_deployment_target(config)
     seo_data = json.loads((ROOT / "data" / "seo.json").read_text(encoding="utf-8"))
     all_pages = [meta["file"] for meta in seo_data["pages"].values()]
-    core_viewport_pages = ["index.html", "demo.html", "india.html", "settings.html", "profiles.html", "image-gallery.html", "about.html"]
+    core_viewport_pages = ["index.html", "demo.html", "india.html", "settings.html", "profiles.html", "image-gallery.html", "video-gallery.html", "about.html"]
 
-    httpd, port = start_server(DIST)
-    base_url = f"http://127.0.0.1:{port}"
+    httpd, port = start_preview_server(DIST, base_path=target.base_path, port=0, quiet=True)
+    base_url = f"http://127.0.0.1:{port}{target.base_path}"
     errors: list[str] = []
     checks_summary: list[str] = []
 
@@ -126,13 +113,19 @@ def main() -> None:
             if not page.locator("#lightbox").is_hidden():
                 errors.append("Lightbox did not close on button click.")
 
-            # Video attributes check
+            # Video attributes check (all videos on Home)
             vid_ok = page.evaluate(
-                """() => { const v = document.querySelector('video');
-                return v && v.hasAttribute('controls') && v.getAttribute('preload') === 'none' && v.getAttribute('src').includes('school.mp4'); }"""
+                """() => {
+                  const vids = Array.from(document.querySelectorAll('video'));
+                  const srcs = vids.map(v => v.getAttribute('src') || '');
+                  return vids.length >= 2
+                    && vids.every(v => v.hasAttribute('controls') && v.getAttribute('preload') === 'none')
+                    && srcs.some(s => s.includes('winter-mode-commercial.mp4'))
+                    && srcs.some(s => s.includes('school.mp4'));
+                }"""
             )
             if not vid_ok:
-                errors.append("Video element missing controls, preload='none', or school.mp4 src.")
+                errors.append("Video elements on index.html missing controls, preload='none', or expected MP4 sources.")
 
             # Mobile drawer test at 360px
             page.set_viewport_size({"width": 360, "height": 800})

@@ -38,7 +38,8 @@
       "secondaryKeywords": ["school bell summer winter setting", "exam bell timer", "half day bell setting", "Saturday school bell"],
       "related": ["timetable", "settings", "examples"],
       "imageInserts": {"1": "profiles", "2": "gate", "5": "pickup"},
-      "showInteractiveDemo": true
+      "showInteractiveDemo": true,
+      "showVideo": true
     },
     "settings": {
       "file": "settings.html",

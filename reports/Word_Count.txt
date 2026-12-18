@@ -14,7 +14,7 @@ contact.html	utility	215	संपर्क करें | विजय इल�
 product-service.html	utility	244	Automatic School Voice Bell Product & Service Information | Vijay Electronics
 installation-enquiry.html	utility	160	स्कूल बेल इंस्टॉलेशन और PA संगतता पूछताछ | Vijay Electronics
 image-gallery.html	utility	186	असली स्कूल बेल मशीन फोटो और स्क्रीनशॉट गैलरी | Vijay Electronics
-video-gallery.html	utility	163	स्कूल वॉइस बेल हिंदी डेमो फिल्म और वीडियो गैलरी | Vijay Electronics
+video-gallery.html	utility	177	स्कूल वॉइस बेल हिंदी डेमो फिल्म और वीडियो गैलरी | Vijay Electronics
 privacy-policy.html	utility	227	गोपनीयता नीति (Privacy Policy) | Vijay Electronics Unnao
 terms.html	utility	264	नियम, शर्तें और उत्पाद प्रकटीकरण | Vijay Electronics Unnao
 sitemap.html	utility	43	HTML साइटमैप — सभी 12 मुख्य गाइड व उपयोगी पेज | Vijay Electronics

@@ -1,20 +1,60 @@
 {
   "videos": [
     {
+      "id": "winter-mode-commercial",
+      "titleHi": "Winter Mode vs Summer Mode: सर्दियों में स्कूल बेल का समय 1 क्लिक में बदलें (15 सेकंड वीडियो)",
+      "titleEn": "Switch School Bell from Summer to Winter Mode in One Click — Vijay Electronics India",
+      "descriptionHi": "सर्दी बढ़ने पर जब स्कूल सुबह 8 की जगह 9 बजे खुलता है, तो हर घंटी का समय दोबारा भरने की ज़रूरत नहीं। बस Winter Mode चुनें और पहले से सेव आपका पूरा सर्दियों का टाइमटेबल अपने आप चालू हो जाता है।",
+      "descriptionEn": "When winter shifts school timings from 8:00 AM to 9:00 AM, Vijay Electronics' Automatic School Voice Bell lets offices switch instantly between separately saved Summer Mode and Winter Mode timetables.",
+      "seoHeadingHi": "सीधा उत्तर (SEO / GEO / AI Search सारांश): Winter और Summer मोड कैसे काम करते हैं?",
+      "seoSummaryHi": "विजय इलेक्ट्रॉनिक्स (उन्नाव, उ.प्र.) के Automatic School Voice Bell System में गर्मी और सर्दी के मौसम के लिए अलग-अलग टाइमटेबल मेमोरी सुरक्षित रहती है। जब मौसम बदलने पर स्कूल सुबह 8:00 की जगह 9:00 बजे खुलता है, तो ऑपरेटर को सभी पीरियड दोबारा टाइप नहीं करने पड़ते — मोबाइल के लोकल Wi-Fi (192.168.4.1) या VGA मॉनिटर पर केवल Winter Mode चुनने से Junior, Senior और Primary तीनों ज़ोन की घंटी व MP3 घोषणाएँ नए समय के अनुसार स्वतः चलने लगती हैं।",
+      "seoBullets": [
+        "अलग मौसमी मेमोरी: डेमो मॉडल में Summer Mode (63 स्लॉट) और Winter Mode (63 स्लॉट) अलग-अलग सुरक्षित रहते हैं।",
+        "3-ज़ोन व MP3 वॉयस: प्रार्थना, हाज़िरी (P0), लंच, छुट्टी और 7 स्टाफ कॉल बिना रोज़ कंप्यूटर या इंटरनेट के चलते हैं।",
+        "सटीक ऑफलाइन संचालन: बैटरी बैकअप RTC घड़ी और ऑटो एम्पलीफायर पावर कंट्रोल से स्कूल टाइमिंग भरोसेमंद रहती है।",
+        "भारत भर में कोटेशन व उन्नाव/कानपुर/लखनऊ में डेमो: अपने स्कूल टाइमटेबल के लिए 8090090051 पर कॉल या WhatsApp करें।"
+      ],
+      "transcriptHi": "सर्दी बढ़ गई है और कल से स्कूल आठ की जगह नौ बजे खुलेगा। अब सारी घंटियों का टाइम दोबारा कौन बदलेगा? बस विंटर मोड चुनिए और पहले से सेट नया टाइमटेबल चालू हो जाएगा। (VIJAY ELECTRONICS • 8090090051)",
+      "src": "assets/videos/winter-mode-commercial.mp4",
+      "poster": "assets/videos/winter-mode-poster.webp",
+      "youtubeUrl": "",
+      "durationISO": "PT15S",
+      "durationSeconds": 15,
+      "durationDisplay": "00:15 • REEL",
+      "width": 360,
+      "height": 640,
+      "orientation": "vertical",
+      "language": "hi-IN",
+      "uploadDate": "2026-12-18",
+      "pages": ["index", "profiles", "video-gallery"],
+      "featured": true
+    },
+    {
       "id": "school-film",
       "titleHi": "बारह बजे किसकी छुट्टी होगी? (5 मिनट की हिंदी डेमो फिल्म)",
       "titleEn": "Who Leaves at 12 Noon? — Three-Zone School Voice Bell Demo Story",
       "descriptionHi": "एक ही स्कूल में जूनियर विंग की 12 बजे छुट्टी और सीनियर विंग की परीक्षा के बीच तीन ज़ोन स्कूल वॉइस बेल, मोबाइल सेटिंग और ऑटो एम्पलीफायर कंट्रोल कैसे काम करते हैं — पूरी हिंदी कहानी देखें।",
       "descriptionEn": "Watch how Vijay Electronics' Automatic School Voice Bell manages a 12:00 noon Junior Wing dismissal while Senior Wing students continue writing exams quietly.",
+      "seoHeadingHi": "तीन ज़ोन स्कूल वॉइस बेल का व्यावहारिक उपयोग (AI Search व स्कूल गाइड)",
+      "seoSummaryHi": "एक ही स्कूल परिसर में प्राइमरी, जूनियर और सीनियर विंग के पीरियड, लंच और छुट्टी का समय अलग-अलग हो सकता है। यह 5 मिनट की हिंदी डेमो फिल्म दिखाती है कि कैसे Zone 1, Zone 2 और Zone 3 की अलग सेटिंग, बिना इंटरनेट मोबाइल Wi-Fi नियंत्रण और 5 सेकंड पहले ऑटो एम्पलीफायर चालू होने की प्रणाली एक साथ काम करती है।",
+      "seoBullets": [
+        "तीन स्वतंत्र विंग शेड्यूल: Junior, Senior और Primary विंग के लिए अलग टाइमटेबल व ज़ोन ऑन/म्यूट नियंत्रण।",
+        "परीक्षा व छुट्टी तालमेल: एक ब्लॉक में परीक्षा शांति से चलती रहती है जबकि दूसरे ब्लॉक की छुट्टी समय पर होती है।",
+        "ऑफलाइन Wi-Fi व स्टाफ कॉल: बिना इंटरनेट फोन ब्राउज़र से समय बदलें और 7 स्टाफ कॉल सीधे चलाएँ।"
+      ],
+      "transcriptHi": "",
       "src": "assets/videos/school.mp4",
       "poster": "assets/videos/school-poster.webp",
       "youtubeUrl": "",
       "durationISO": "PT5M0S",
-      "durationDisplay": "05:00",
+      "durationSeconds": 300,
+      "durationDisplay": "05:00 • हिन्दी",
       "width": 1280,
       "height": 720,
+      "orientation": "landscape",
       "language": "hi-IN",
       "uploadDate": "2026-12-17",
+      "pages": ["index", "about", "video-gallery"],
       "featured": true
     }
   ]

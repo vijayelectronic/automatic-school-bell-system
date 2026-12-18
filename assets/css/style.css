@@ -801,6 +801,59 @@ tr:nth-child(even) td {
   background: #000000;
 }
 
+.movie.movie-vertical {
+  grid-template-columns: minmax(240px, 320px) 1fr;
+  align-items: start;
+}
+
+.movie.movie-vertical video {
+  max-width: 320px;
+  margin: 0 auto;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+}
+
+.video-seo-box {
+  margin-top: 14px;
+  padding: 16px 18px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(125, 223, 204, 0.28);
+  border-radius: 12px;
+}
+
+.video-seo-box h3 {
+  margin: 0 0 8px;
+  font-size: 16.5px;
+  color: var(--gold-400);
+}
+
+.video-seo-box p {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #e2eef7;
+}
+
+.video-seo-box ul {
+  margin: 0 0 10px;
+  padding-left: 18px;
+  color: #d0e4f3;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.video-seo-box li {
+  margin-bottom: 4px;
+}
+
+.video-transcript {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 14px;
+  color: #bdd4e7;
+}
+
 .movie h2 { color: #ffffff; margin: 10px 0 12px; }
 .movie p { color: #dce9f5; }
 
@@ -1067,6 +1120,7 @@ footer a:hover {
   .hero-grid,
   .columns,
   .movie,
+  .movie.movie-vertical,
   .footer-grid {
     grid-template-columns: 1fr;
   }
